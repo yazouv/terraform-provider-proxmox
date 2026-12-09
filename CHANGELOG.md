@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.125.3](https://github.com/bpg/terraform-provider-proxmox/compare/v0.125.2...v0.125.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **docs:** replace dead ubuntu image urls in resource examples ([#3421](https://github.com/bpg/terraform-provider-proxmox/issues/3421)) ([bf03c1a](https://github.com/bpg/terraform-provider-proxmox/commit/bf03c1a7ee05e7af23b3afdae2d7e36cebd189ab))
+* **file:** stop retrying content list on a disabled datastore ([#3419](https://github.com/bpg/terraform-provider-proxmox/issues/3419)) ([d18b019](https://github.com/bpg/terraform-provider-proxmox/commit/d18b0198b9351c3f5b44b2b11426283a19b2816f))
+* **network:** keep autostart = false on linux vlan ([#3418](https://github.com/bpg/terraform-provider-proxmox/issues/3418)) ([31672e4](https://github.com/bpg/terraform-provider-proxmox/commit/31672e4f327ae7509212774977162e1557a4784c))
+* **sdn:** update subnet in place instead of replacing it ([#3412](https://github.com/bpg/terraform-provider-proxmox/issues/3412)) ([0e90d2e](https://github.com/bpg/terraform-provider-proxmox/commit/0e90d2e34655dcc08a5087447693e8c0e43beb77))
+
+
+### Miscellaneous
+
+* **ci:** remove project automation workflow ([#3415](https://github.com/bpg/terraform-provider-proxmox/issues/3415)) ([7c71eef](https://github.com/bpg/terraform-provider-proxmox/commit/7c71eef5ef951991bca2c35b484cd5c077151eb4))
+* **ci:** update crazy-max/ghaction-import-gpg action (v7.0.0 → v7.1.0) ([#3416](https://github.com/bpg/terraform-provider-proxmox/issues/3416)) ([3edbafc](https://github.com/bpg/terraform-provider-proxmox/commit/3edbafc33e4f3cc6e58ab2eaf81fd85f130dc20e))
+* **ci:** update googleapis/release-please-action digest (45996ed → 21a2b05) ([#3407](https://github.com/bpg/terraform-provider-proxmox/issues/3407)) ([b235156](https://github.com/bpg/terraform-provider-proxmox/commit/b23515617458c56e89b3c6699a39ca30750c1e4d))
+* **deps:** update image golang (1.27.4 → 1.27.5) ([#3408](https://github.com/bpg/terraform-provider-proxmox/issues/3408)) ([8b2f3e4](https://github.com/bpg/terraform-provider-proxmox/commit/8b2f3e4045b15d204f2b0ae07821cfdce1ca7629))
+* **deps:** update module github.com/brianvoe/gofakeit/v7 (v7.18.11 → v7.18.12) ([#3409](https://github.com/bpg/terraform-provider-proxmox/issues/3409)) ([6c10a31](https://github.com/bpg/terraform-provider-proxmox/commit/6c10a31901b7c25cbedcee5cbfc1c8988bc5a14d))
+* **deps:** update module github.com/diskfs/go-diskfs (v1.9.4 → v1.9.5) ([#3410](https://github.com/bpg/terraform-provider-proxmox/issues/3410)) ([ce4737a](https://github.com/bpg/terraform-provider-proxmox/commit/ce4737aca8f8b3a30a0d0721714c5aa7117a4b5a))
+* **deps:** update module golang.org/x/net (v0.63.0 → v0.64.0) ([#3417](https://github.com/bpg/terraform-provider-proxmox/issues/3417)) ([73cc3e9](https://github.com/bpg/terraform-provider-proxmox/commit/73cc3e9139e39ed52013f59563f4749cf3126a40))
+
 ## [0.125.2](https://github.com/bpg/terraform-provider-proxmox/compare/v0.125.1...v0.125.2) (2026-12-08)
 
 
